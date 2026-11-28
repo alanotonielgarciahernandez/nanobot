@@ -1,68 +1,74 @@
-<!-- markdownlint-disable heading-start-left first-line-h1 -->
-<!-- markdownlint-capture -->
-<!-- markdownlint-disable no-inline-html heading-increment -->
-
-<div align='center'>
+<div align="center">
 
 # Nanobot
 
-Simple Discord bot, now powered by Python + discord.py
+**Simple Discord bot powered by Python and discord.py.**  
+**Bot de Discord simple desarrollado con Python y discord.py.**
+
+[![Python](https://img.shields.io/badge/Python-3.14+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordpy.readthedocs.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
 </div>
 
-## Information
+---
 
-Started in September 4th, 2023, Nanobot is a Discord bot that started development with my interest in making a Discord bot after I learned how to code in JavaScript and Node.js.
+## What it does / Qué hace
 
-This repository was created in October 2026 with a migration to **Python + discord.py**.
+- Responds to basic Discord commands.  
+  *Responde a comandos básicos de Discord.*
 
-## Requirements
+- Magic 8-ball style answers.  
+  *Respuestas estilo bola mágica 8.*
+
+- Message cleanup command.  
+  *Comando para limpiar mensajes.*
+
+- Ping command to check latency.  
+  *Comando ping para verificar latencia.*
+
+## Commands / Comandos
+
+| Command / Comando | Description / Descripción |
+|-------------------|---------------------------|
+| `@Bot help [command]` | Show command help / Mostrar ayuda del comando |
+| `@Bot ping` | Check if the bot is online / Verificar si el bot está en línea |
+| `@Bot 8ball <question>` | Magic 8-ball answer / Respuesta de bola mágica 8 |
+| `@Bot clean [n]` | Delete the last n messages (max 100) / Eliminar los últimos n mensajes (máx. 100) |
+
+## Tech Stack / Tecnologías
+
+- **Language / Lenguaje:** Python
+- **Library:** discord.py
+- **Config:** python-dotenv
+
+## How to run it / Cómo correrlo
+
+### Requirements / Requisitos
 
 - Python 3.14+
-- A Discord bot token
-- **Message Content Intent** enabled
+- Discord bot token
+- Message Content Intent enabled
 
-Install dependencies:
+### Steps / Pasos
 
-```sh
+```bash
+git clone https://github.com/alanotonielgarciahernandez/nanobot.git
+cd nanobot
 pip install -r requirements.txt
-```
-
-## Environment Variables
-
-Copy the example file and fill in your values:
-
-```sh
 cp .env.example .env
-```
-
-Required variables:
-
-| Variable         | Description                  |
-|------------------|------------------------------|
-| `DISCORD_TOKEN`  | Your Discord bot token       |
-
-## How to run
-
-```sh
+# Edit .env and add your DISCORD_TOKEN
 python bot.py
 ```
 
-Make sure **Message Content Intent** is enabled in the [ Discord Developer Portal ]( https://discord.com/developers/applications ), this allows the bot to read [ messages content data ]( https://support-dev.discord.com/hc/en-us/articles/6207308062871-What-are-Privileged-Intents ).
+## Status / Estado
 
-## Commands
+Current active version (Python).  
+*Versión actual activa (Python).*
 
-| Command               | Description                                                                   |
-|-----------------------|-------------------------------------------------------------------------------|
-| `@Bot help [command]` | Get command information and usage.                                            |
-| `@Bot ping`           | Check if the bot is online. Replies with latency in ms.                       |
-| `@Bot 8ball <q>`      | Magic 8-ball style answers to a question.                                     |
-| `@Bot clean [n]`      | Delete the last `n` messages (default 10, max 100). Requires Manage Messages. |
+See the [legacy branch](https://github.com/alanotonielgarciahernandez/nanobot/tree/legacy) for the original JavaScript version.  
+*Ver la [rama legacy](https://github.com/alanotonielgarciahernandez/nanobot/tree/legacy) para la versión original en JavaScript.*
 
-Aliases: `@Bot eightball`, `@Bot clear`, `@Bot purge`.
+## License / Licencia
 
-## Technologies
-
-- **Language:** Python
-- **Discord library:** [ discord.py ]( https://discordpy.readthedocs.io )
-- **Config:** python-dotenv
+MIT
