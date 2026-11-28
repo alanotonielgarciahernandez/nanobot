@@ -1,77 +1,72 @@
-<!-- markdownlint-disable heading-start-left first-line-h1 -->
-<!-- markdownlint-capture -->
-<!-- markdownlint-disable no-inline-html heading-increment -->
+<div align="center">
 
-<div align='center'>
+# Nanobot (Legacy)
 
-  # Nanobot
+**Discord bot written in JavaScript with discord.js.**  
+**Bot de Discord escrito en JavaScript con discord.js.**
+
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.js.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
 </div>
 
-# Information
-Started in September 4th, 2023, Nanobot is a simple Discord bot that started development with my interest in making a Discord bot after I learned how to code in JavaScript and Node.js.
+---
 
-After creating the first version of the bot, there was a time when I had to lend my phone to my siblings, so I came up with the idea that they would have to interact with the bot in order to use my phone—by completing a simple task, which would just be answering a question, perhaps one of those about local jokes. That's how the phone command started.
+## What it does / Qué hace
 
-At one point, my sister was eagerly awaiting the release of a new Billie Eilish album, so I created a countdown that sent her a daily message with the number of days remaining and a random related GIF. I was waiting for Persona 3 Reload myself, so I added a second countdown for its release—and sent her those messages too, just to tease her a little.
+- Basic Discord commands (ping, 8ball, clear).  
+  *Comandos básicos de Discord (ping, 8ball, clear).*
 
-After my siblings got their phones, the phone commands were not longer used, and neither was Nanobot.
+- Phone access system with daily tasks.  
+  *Sistema de acceso al teléfono con tareas diarias.*
 
-# How to use
+- Scheduled daily countdown messages with GIFs.  
+  *Mensajes diarios programados con cuentas regresivas y GIFs.*
 
-## Requirements
-[ NodeJS ]( https://nodejs.org/ ) and [ Yarn ]( https://yarnpkg.com/ ) are required to start working in this project.  
-Install all Node modules by opening a shell and running the following command inside the project folder:
-```sh
+## Commands / Comandos
+
+| Command / Comando | Description / Descripción |
+|-------------------|---------------------------|
+| `ping` | Check if the bot is online / Verificar si el bot está en línea |
+| `8ball` | Magic 8-ball answer / Respuesta de bola mágica 8 |
+| `clear [n]` | Delete the last n messages / Eliminar los últimos n mensajes |
+| `phone` | Request phone access by completing a task / Solicitar acceso al teléfono completando una tarea |
+| `verify` | Manually verify a phone task (admin) / Verificar manualmente una tarea de teléfono (admin) |
+
+## Tech Stack / Tecnologías
+
+- **Language / Lenguaje:** JavaScript
+- **Runtime:** Node.js
+- **Library:** discord.js
+- **Package Manager:** Yarn
+
+## How to run it / Cómo correrlo
+
+### Requirements / Requisitos
+
+- Node.js
+- Yarn
+- Discord bot token
+
+### Steps / Pasos
+
+```bash
+git clone -b legacy https://github.com/alanotonielgarciahernandez/nanobot.git
+cd nanobot
 yarn install
+# Add your bot token to config.json
+yarn dev
 ```
 
-## Bot token
-Set yout Discord bot token into botToken filed on config.json file.
+## Status / Estado
 
-## Build the project
-Open a shell and run the command below to build the production version of the project.
-```sh
-yarn build
-```
+Legacy version (JavaScript). No longer actively maintained.  
+*Versión legacy (JavaScript). Ya no se mantiene activamente.*
 
-# Functions
-This Discord bot can respond to commands and run scheduled events.
+The current version is available on the [master branch](https://github.com/alanotonielgarciahernandez/nanobot).  
+*La versión actual está disponible en la [rama master](https://github.com/alanotonielgarciahernandez/nanobot).*
 
-## Ping command
-Used to check whether the bot is listening to the server channels. It answers
-with "Pong!" and the response time in milliseconds.
+## License / Licencia
 
-## 8ball command
-Returns a random "Yes" or "No" answer.
-
-## Clear command
-Clears a given number of messages from the channel. The default is 10 messages,
-with a maximum of 100.
-
-## Phone command
-Requests access to the phone by assigning a task to the user. Completing the
-task enables phone access until the next day.
-
-## Verify task command
-Allows the configured administrator to manually verify a user's phone task.
-
-## Phone debug command
-Requests a phone task without the regular date and availability checks. This
-command is intended for debugging.
-
-## Test command
-Provides a test command for development purposes.
-
-## Scheduled events
-The bot automatically loads and starts scheduled events that:
-
-- Send a daily Persona game GIF.
-- Send daily countdown GIFs for the Persona 3 Reload soundtrack, the Coraline
-  remaster, and the Billie Eilish album.
-
-# Technologies
-- Programming Language: JavaScript
-- Runtime Environment: [ NodeJS ]( https://github.com/nodejs/node )
-- Package Manager: [ Yarn ]( https://github.com/yarnpkg/berry )
-- Changes Monitor: [ Nodemon ]( https://nodemon.io/ )
-- Discord API Library: [ discord.js ]( https://discord.js.org/ )
+MIT
